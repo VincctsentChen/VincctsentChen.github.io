@@ -253,6 +253,21 @@
     .papers li { padding: 14px 0; }
     .papers li + li { border-top: 1px solid var(--border); }
     .papers li strong, .papers li span { display: block; }
+    .affiliation {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+    }
+    .affiliation img {
+      flex: none;
+      object-fit: contain;
+    }
+    .role-heading { margin-bottom: 10px; }
+    .hero .subtitle a { text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 600px) {
+      .affiliation { flex-direction: column; align-items: flex-start; }
+    }
     @media (max-width: 780px) {
       header { position: static; }
       .nav-links { gap: 8px 18px; }
@@ -273,7 +288,7 @@
     <img class="profile-photo" src="assets/profile.jpg" alt="Zequn Chen">
     <div>
       <h1>Zequn (Vincent) Chen</h1>
-      <p class="subtitle">PhD student in Statistics and Machine Learning at Dartmouth College</p>
+      <p class="subtitle">I’m a PhD student in Statistics and Machine Learning at Dartmouth College, advised by Professor <a href="https://engineering.dartmouth.edu/community/faculty/wesley-marrero">Wesley Marrero</a>.</p>
       <p>I study how AI agents can make decisions grounded in evidence and improve outcomes over time. My research combines reinforcement learning (RL), large language models (LLMs), and agentic reasoning to help agents verify facts, weigh alternatives, and learn from feedback.</p>
       <p>I expect to complete my PhD in January 2027. That month, I’ll join TikTok as a Machine Learning Engineer on the Risk and Integrity team in Seattle, WA.</p>
       <div class="buttons">
@@ -307,12 +322,24 @@
   </section>
   <section id="experience">
     <h2 class="section-title">Industry experience</h2>
-    <article class="card"><h3>Amazon · Applied Scientist Intern</h3>
-      <p class="meta">Seattle, WA · June–September 2026</p>
+    <article class="card">
+      <div class="affiliation role-heading">
+        <div>
+          <h3>Amazon · Applied Scientist Intern</h3>
+          <p class="meta">Seattle, WA · June–September 2026</p>
+        </div>
+        <img src="assets/logos/amazon.svg" width="112" height="38" alt="">
+      </div>
       <p>I built a seller-risk pipeline that sent high-confidence cases to a predictive model and ambiguous cases to an LLM. The hybrid approach improved precision by 4% and recall by 11%.</p>
     </article>
-    <article class="card"><h3>Wayfair · Machine Learning Scientist Intern</h3>
-      <p class="meta">Boston, MA · June–August 2025</p>
+    <article class="card">
+      <div class="affiliation role-heading">
+        <div>
+          <h3>Wayfair · Machine Learning Scientist Intern</h3>
+          <p class="meta">Boston, MA · June–August 2025</p>
+        </div>
+        <img src="assets/logos/wayfair.svg" width="116" height="28" alt="">
+      </div>
       <p>I used an LLM to label which products go well together, checked its labels against human judgments, and trained a model to score new pairs. Adding compatibility to recommendation ranking improved Precision@5 by 6% in offline evaluation.</p>
       <p><a href="https://www.aboutwayfair.com/careers/tech-blog/teaching-wayfairs-catalog-to-see-style-an-llm-powered-style-compatibility-labeling-pipeline-on-google-cloud">Read my article on the Wayfair Tech Blog</a></p>
     </article>
@@ -337,9 +364,18 @@
   <section id="education">
     <h2 class="section-title">Education</h2>
     <div class="card"><ul class="papers">
-      <li><strong>Dartmouth College</strong>PhD in Statistics and Machine Learning · Expected January 2027<span class="meta">Graduate Research Assistant, Thayer School of Engineering · June 2023–present</span></li>
-      <li><strong>University of Michigan</strong>MS in Operations Research · December 2022<span class="meta">Graduated with Distinction · Outstanding Graduate Student</span></li>
-      <li><strong>Wuhan University of Technology</strong>BSc in Finance · June 2021<span class="meta">Graduated with Distinction · Outstanding Student</span></li>
+      <li class="affiliation">
+        <div><strong>Dartmouth College</strong>PhD in Statistics and Machine Learning · Expected January 2027<span class="meta">Graduate Research Assistant, Thayer School of Engineering · June 2023–present</span></div>
+        <img src="assets/logos/dartmouth.svg" width="64" height="64" alt="">
+      </li>
+      <li class="affiliation">
+        <div><strong>University of Michigan</strong>MS in Operations Research · December 2022<span class="meta">Graduated with Distinction · Outstanding Graduate Student</span></div>
+        <img src="assets/logos/michigan.svg" width="64" height="64" alt="">
+      </li>
+      <li class="affiliation">
+        <div><strong>Wuhan University of Technology</strong>BSc in Finance · June 2021<span class="meta">Graduated with Distinction · Outstanding Student</span></div>
+        <img src="assets/logos/whut.png" width="64" height="64" alt="">
+      </li>
     </ul></div>
   </section>
 </main>
