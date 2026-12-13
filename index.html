@@ -287,22 +287,21 @@
   <section id="research">
     <h2 class="section-title">Selected research</h2>
     <article class="card">
-      <h3>Reducing memorization in vision-language models</h3>
-      <p>I developed READ to help models base their answers on evidence in the document they are reading. On ID-document templates unseen during training, fine-tuning Qwen3.5-9B and applying READ improved extraction accuracy by 24% and reduced repetition of memorized information by 87%.</p>
+      <h3>Reducing Memorization in Vision-Language Models</h3>
+      <p>Vision-language models can reproduce memorized information from training data when extracting information from new documents, compromising accuracy and data privacy. I developed <strong>READ</strong>, a framework that combines <strong>counterfactual fine-tuning with risk-based agentic evidence verification</strong>. During training, I modified individual document fields while preserving their visual context, encouraging models to rely on observable evidence. During inference, a learned routing mechanism identifies potentially unreliable predictions and selectively verifies them using additional visual evidence. On previously unseen identity-document templates, fine-tuning Qwen3.5-9B with READ <strong>improved extraction accuracy by 24% and reduced the reproduction of memorized information by 87%</strong>.</p>
     </article>
     <article class="card">
-      <h3>When should an emergency triage model ask for help?</h3>
-      <p>I built a routing policy using 418,000 MIMIC-IV-ED encounters. It combines chief complaints with structured triage data to estimate acuity and the risk of assigning too low an urgency. The policy assigned 84.1% of cases to a predictive model, 4.0% to a language model, and 11.9% to human review.</p>
-      <p>In a retrospective comparison on the same 45,407 automated encounters, selective language-model intervention raised accuracy from <strong>66.1% to 70.0%</strong>.</p>
+      <h3>Selective AI Automation for Emergency Department Triage</h3>
+      <p>Machine learning models can underestimate patient urgency, while applying large language models (LLMs) to every encounter introduces additional computational costs and potential errors. I developed a <strong>two-stage decision framework</strong> that determines when to trust a predictive model, invoke an LLM, or defer to human judgment. The framework estimates the risk of severe undertriage and evaluates whether additional LLM reasoning is likely to improve the prediction. Using 418,000 emergency department encounters from MIMIC-IV-ED, the framework assigned 84.1% of cases to machine learning, 4.0% to LLMs, and 11.9% to human review. Across 45,407 automated encounters, selective LLM intervention <strong>increased prediction accuracy from 66.1% to 70.0%</strong>.</p>
     </article>
     <article class="card">
-      <h3>Fair multi-armed bandits for LLM systems</h3>
-      <p>I study how bandit algorithms can balance rewards with fairness when group membership is uncertain. My approach uses a language model to estimate the probability of membership in each group. The bandit uses these probabilities to choose an action, then learns from the reward to improve future estimates.</p>
+      <h3>Fair Multi-Armed Bandits for LLM-Based Decision Making</h3>
+      <p>Ensuring fairness in sequential decision-making is challenging when individual group membership is uncertain and must be inferred from unstructured information. I developed a <strong>fair contextual multi-armed bandit algorithm</strong> that incorporates probabilistic group membership estimated by LLMs. The algorithm learns from observed rewards while constraining differences in decision probabilities among individuals with similar characteristics. I also established theoretical guarantees on cumulative regret under fairness constraints. In an emergency healthcare application, the framework improved the quality of LLM-generated patient guidance by incorporating estimated urgency probabilities, while promoting consistent recommendations for clinically similar patients.</p>
       <p><a href="https://github.com/VincctsentChen/Fair-Mult-arm-Bandit-for-LLM-Applications">View the code and demo on GitHub</a></p>
     </article>
     <article class="card">
-      <h3>Fairness in hypertension treatment</h3>
-      <p>I built a simulator of ten years of hypertension progression and trained a reinforcement learning policy to compare treatment strategies. In simulation, the policy increased total symptom improvement by 35% and improved the study’s fairness metric by 18%.</p>
+      <h3>Fair Reinforcement Learning for Personalized Hypertension Treatment</h3>
+      <p>Reinforcement learning algorithms that maximize average treatment benefits can produce substantial disparities among patients with similar health conditions. I developed a <strong>fair distributional reinforcement learning framework</strong> that models the full distribution of long-term treatment outcomes and incorporates fairness constraints into policy optimization. The framework minimizes differences in predicted outcome distributions among clinically similar patients while preserving personalized treatment recommendations. I also developed a simulator to evaluate treatment strategies over ten years of hypertension progression. In simulation, the proposed framework <strong>increased total symptom improvement by 35% and improved the fairness metric by 18%</strong>.</p>
       <p><a href="https://github.com/VincctsentChen/Distributional_Reinforcement_Learning_Treatment_Recommendation">Treatment recommendation code</a></p>
     </article>
   </section>
