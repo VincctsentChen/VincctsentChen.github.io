@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vincent Chen | Personal Website</title>
+  <title>Zequn (Vincent) Chen | Machine Learning Research</title>
 
   <style>
     :root {
@@ -251,171 +251,106 @@
         justify-content: center;
       }
     }
+
+    html { scroll-padding-top: 90px; }
+    .nav-links { flex-wrap: wrap; justify-content: center; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 2.85rem); line-height: 1.15; margin-bottom: 14px; }
+    .nav-name { font-weight: 700; color: var(--text); }
+    .card h3 { margin-bottom: 6px; }
+    .card p + p { margin-top: 10px; }
+    .meta { color: #475569; font-size: .94rem; }
+    .papers { list-style: none; padding: 0; }
+    .papers li { padding: 14px 0; }
+    .papers li + li { border-top: 1px solid var(--border); }
+    .papers li strong, .papers li span { display: block; }
+    @media (max-width: 780px) {
+      header { position: static; }
+      .nav-links { gap: 8px 18px; }
+      html { scroll-padding-top: 16px; }
+      .container { padding: 32px 18px; }
+      section { margin-bottom: 48px; }
+    }
   </style>
 </head>
 
 <body>
-  <header>
-    <nav class="nav">
-      <h1>Vincent (Zequn) Chen</h1>
-      <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#updates">Updates</a>
-        <a href="#research">Research</a>
+<header><nav class="nav" aria-label="Main navigation">
+  <a class="nav-name" href="#home">Zequn (Vincent) Chen</a>
+  <div class="nav-links"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#education">Education</a></div>
+</nav></header>
+<main class="container">
+  <section id="home" class="hero">
+    <img class="profile-photo" src="assets/profile.jpg" alt="Zequn Chen">
+    <div>
+      <h1>Zequn (Vincent) Chen</h1>
+      <p class="subtitle">PhD student in Statistics and Machine Learning at Dartmouth College</p>
+      <p>I study how to decide which cases a machine-learning model can handle, which would benefit from a language model, and which need human judgment. At Dartmouth, I apply this question to emergency department triage. At Amazon, I worked on a related problem in seller verification.</p>
+      <p>I expect to complete my PhD in January 2027. That month, I’ll join TikTok as a Machine Learning Engineer on the Risk and Integrity team in Seattle, WA.</p>
+      <div class="buttons">
+        <a class="button" href="mailto:zequn2025@outlook.com">Email me</a>
+        <a class="button secondary" href="https://scholar.google.com/citations?user=jRJEiaIAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="button secondary" href="https://github.com/VincctsentChen">GitHub</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/zequn-vincent-chen-ba23b9184/">LinkedIn</a>
       </div>
-    </nav>
-  </header>
-
-  <main class="container">
-    <!-- Home Section -->
-    <section id="home" class="hero">
-      <!-- Option 1: Use this placeholder before adding your photo -->
-      <img src="assets/profile.jpg" alt="Vincent Chen profile photo" class="profile-photo" />
-
-      <div>
-        <h2>Hi, I’m Vincent (Zequn) Chen.</h2>
-        <p class="subtitle">
-          PhD Student in Statistics and Machine Learning at Dartmouth College
-        </p>
-
-        <p>
-          I am a PhD student at Dartmouth College, working at the intersection of
-          statistical machine learning, reinforcement learning, healthcare AI, and
-          large language model agents.
-        </p>
-
-        <p>
-          My research focuses on developing reliable and interpretable AI systems for
-          decision-making problems, with applications in healthcare, fairness-aware
-          reinforcement learning, and agentic AI workflows.
-        </p>
-
-        <p>
-          I have industry experience in applied machine learning and data science,
-          including internship work on LLM-powered feature extraction, recommendation
-          systems, and scalable AI pipelines. 
-        </p>
-
-        <p>
-          Outside of research, I enjoy exploring new technologies, writing technical
-          articles, reading, and stock investment.
-        </p>
-
-        <div class="buttons">
-          <a class="button" href="https://github.com/VincctsentChen" target="_blank">GitHub</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/zequn-vincent-chen-ba23b9184/" target="_blank">LinkedIn</a>
-          <a class="button secondary" href="mailto:czq1357328539@gmail.com">Email Me</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Updates Section -->
-    <section id="updates">
-      <h2 class="section-title">Updates</h2>
-
-      <div class="updates-list">
-        <div class="card">
-          <div class="update-date">May 2026</div>
-          <div class="update-title">Upcoming Applied Scientist Intern at Amazon</div>
-          <p>
-            I accepted an Applied Scientist Internship offer at Amazon, where I will work
-            on machine learning and LLM-powered abuse prevention project.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="update-date">May 2026</div>
-          <div class="update-title">LLM Feature Engineering Project</div>
-          <p>
-            I developed an LLM-enhanced machine learning pipeline that uses large language
-            models to extract structured features from unstructured text and improve
-            tabular prediction performance.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="update-date">Feb 2026</div>
-          <div class="update-title">Paper Accepted</div>
-          <p>
-            Our paper "A Hierarchical Bayesian Approach for Predictive Analytics of Depression Severity in Medical Students"
-            has been published in Healthcare Analytics!
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="update-date">Jan 2026</div>
-          <div class="update-title">Paper Accepted</div>
-          <p>
-            Our paper "A survey on optimization and machine learning-based fair decision making in healthcare"
-            has been published in Health Care Management Science!
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Research Section -->
-    <section id="research">
-      <h2 class="section-title">Research</h2>
-
-      <div class="research-grid">
-        <div class="card research-card">
-          <h3>Fair Distributional Reinforcement Learning</h3>
-          <p>
-            This project studies distributional reinforcement learning methods for
-            improving stability, fairness, and robustness in sequential decision-making.
-            The work is motivated by healthcare applications where both expected outcomes
-            and outcome distributions matter.
-          </p>
-          <div class="tags">
-            <span class="tag">Reinforcement Learning</span>
-            <span class="tag">Healthcare AI</span>
-            <span class="tag">Fairness</span>
-          </div>
-          <p style="margin-top: 14px;">
-            <a href="https://github.com/VincctsentChen" target="_blank">View project on GitHub →</a>
-          </p>
-        </div>
-
-        <div class="card research-card">
-          <h3>Fair Multi-Armed Bandits for LLM Systems</h3>
-          <p>
-            This project investigates fairness-aware multi-armed bandit algorithms for
-            LLM-powered decision systems. The goal is to balance reward optimization with
-            fairness constraints under adaptive user representations.
-          </p>
-          <div class="tags">
-            <span class="tag">Bandits</span>
-            <span class="tag">Fair ML</span>
-            <span class="tag">LLMs</span>
-          </div>
-          <p style="margin-top: 14px;">
-            <a href="https://github.com/VincctsentChen" target="_blank">View project on GitHub →</a>
-          </p>
-        </div>
-
-        <div class="card research-card">
-          <h3>LLMs as Feature Engineers for Tabular ML</h3>
-          <p>
-            This project studies how large language models can improve traditional
-            machine learning pipelines by extracting structured signals from unstructured
-            context. The extracted features are then used by models such as XGBoost for
-            tabular prediction tasks.
-          </p>
-          <div class="tags">
-            <span class="tag">Feature Engineering</span>
-            <span class="tag">XGBoost</span>
-            <span class="tag">LLMs</span>
-          </div>
-          <p style="margin-top: 14px;">
-            <a href="https://medium.com/@zequn_94519/llms-as-feature-engineers-boosting-california-housing-price-prediction-with-xgboost-249b5a1d280b" target="_blank">View code and article on Medium →</a>
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2026 Vincent Chen. Built with GitHub Pages.</p>
-  </footer>
+    </div>
+  </section>
+  <section id="research">
+    <h2 class="section-title">Selected research</h2>
+    <article class="card">
+      <h3>When should an emergency triage model ask for help?</h3>
+      <p>I built a routing policy using 418,000 MIMIC-IV-ED encounters. It combines chief complaints with structured triage data to estimate acuity and the risk of assigning too low an urgency. The policy assigned 84.1% of cases to a predictive model, 4.0% to a language model, and 11.9% to human review.</p>
+      <p>In a retrospective comparison on the same 45,407 automated encounters, selective language-model intervention raised accuracy from <strong>66.1% to 70.0%</strong>.</p>
+    </article>
+    <div class="research-grid">
+      <article class="card"><h3>Fairness in hypertension treatment</h3>
+        <p>I built a simulator of ten years of hypertension progression and trained a reinforcement learning policy to compare treatment strategies. In simulation, the policy increased total symptom improvement by 35% and improved the study’s fairness metric by 18%.</p>
+        <p><a href="https://github.com/VincctsentChen/Distributional_Reinforcement_Learning_Treatment_Recommendation">Treatment recommendation code</a></p>
+      </article>
+      <article class="card"><h3>Reducing memorization in vision-language models</h3>
+        <p>I developed READ to help models base their answers on evidence in the document they are reading. On ID-document templates unseen during training, fine-tuning Qwen3.5-9B and applying READ improved extraction accuracy by 24% and reduced repetition of memorized information by 87%.</p>
+      </article>
+    </div>
+    <h3>Additional projects</h3>
+    <p><a href="https://github.com/VincctsentChen/Fair-Mult-arm-Bandit-for-LLM-Applications">Fair multi-armed bandits for LLM systems</a> explores how to balance rewards with fairness constraints. In <a href="https://medium.com/@zequn_94519/llms-as-feature-engineers-boosting-california-housing-price-prediction-with-xgboost-249b5a1d280b">LLMs as Feature Engineers</a>, I use text-derived features with XGBoost to predict California housing prices.</p>
+  </section>
+  <section id="experience">
+    <h2 class="section-title">Industry experience</h2>
+    <article class="card"><h3>Amazon · Applied Scientist Intern</h3>
+      <p class="meta">Seattle, WA · June–September 2026</p>
+      <p>I built a seller-risk pipeline that sent high-confidence cases to a predictive model and ambiguous cases to an LLM. The hybrid approach improved precision by 4% and recall by 11%.</p>
+    </article>
+    <article class="card"><h3>Wayfair · Machine Learning Scientist Intern</h3>
+      <p class="meta">Boston, MA · June–August 2025</p>
+      <p>I used an LLM to label which products go well together, checked its labels against human judgments, and trained a model to score new pairs. Adding compatibility to recommendation ranking improved Precision@5 by 6% in offline evaluation.</p>
+      <p><a href="https://www.aboutwayfair.com/careers/tech-blog/teaching-wayfairs-catalog-to-see-style-an-llm-powered-style-compatibility-labeling-pipeline-on-google-cloud">Read my article on the Wayfair Tech Blog</a></p>
+    </article>
+  </section>
+  <section id="publications">
+    <h2 class="section-title">Publications and working papers</h2>
+    <div class="card"><h3>Journal articles</h3>
+      <ul class="papers">
+        <li><strong><a href="https://doi.org/10.1016/j.health.2026.100453">A Hierarchical Bayesian Approach for Predictive Analytics of Depression Severity in Medical Students</a></strong><span>Z. Chen, D. Liu, W. J. Marrero, N. C. Jacobson, and T. Thesen</span><span class="meta">Healthcare Analytics · 2026 · Article 100453</span></li>
+        <li><strong><a href="https://doi.org/10.1007/s10729-025-09749-z">A Survey on Optimization and Machine Learning-Based Fair Decision Making in Healthcare</a></strong><span>Z. Chen and W. J. Marrero</span><span class="meta">Health Care Management Science · 2026 · Volume 29, article 5</span></li>
+        <li><strong><a href="https://doi.org/10.1093/jamiaopen/ooaf174">Fairness-Aware K-Means Clustering in Digital Mental Health for Higher Education Students: A Generalizable Framework for Equitable Clustering</a></strong><span>P. Alluri, Z. Chen, T. Thesen, N. C. Jacobson, and W. J. Marrero</span><span class="meta">JAMIA Open · 2026 · Volume 9, issue 1</span></li>
+      </ul>
+    </div>
+    <div class="card"><h3>Manuscripts</h3>
+      <ul class="papers">
+        <li><strong>READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models</strong><span>Z. Chen, C. Huang, J. Zhang, and H. Wang</span><span class="meta">Working paper</span></li>
+        <li><strong>Risk-Aware ML–LLM–Human Routing for Emergency Department Acuity Prediction</strong><span>Z. Chen, J. Luo, and G. Ma</span><span class="meta">Working paper</span></li>
+        <li><strong>Boosted Distributional Reinforcement Learning: Analysis and Healthcare Applications</strong><span>Z. Chen and W. J. Marrero</span><span class="meta">Under major revision at Production and Operations Management</span></li>
+      </ul>
+    </div>
+  </section>
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card"><ul class="papers">
+      <li><strong>Dartmouth College</strong>PhD in Statistics and Machine Learning · Expected January 2027<span class="meta">Graduate Research Assistant, Thayer School of Engineering · June 2023–present</span></li>
+      <li><strong>University of Michigan</strong>MS in Operations Research · December 2022<span class="meta">Graduated with Distinction · Outstanding Graduate Student</span></li>
+      <li><strong>Wuhan University of Technology</strong>BSc in Finance · June 2021<span class="meta">Graduated with Distinction · Outstanding Student</span></li>
+    </ul></div>
+  </section>
+</main>
+<footer><p>© 2026 Zequn (Vincent) Chen</p></footer>
 </body>
 </html>
