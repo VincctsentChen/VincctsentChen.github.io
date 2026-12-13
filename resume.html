@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé | Zequn (Vincent) Chen</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #1e293b;
+      background: #f8fafc;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { background: white; border-bottom: 1px solid #e2e8f0; }
+    nav, .links, .heading, .contact {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+    }
+    nav, .heading { justify-content: space-between; }
+    nav { max-width: 1050px; margin: auto; padding: 16px 24px; }
+    nav a { color: inherit; font-weight: 500; }
+    nav > a { font-weight: 700; }
+    [aria-current] { color: #2563eb; text-decoration: underline; text-underline-offset: 6px; }
+    main {
+      max-width: 940px;
+      margin: 36px auto;
+      padding: 40px 48px;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+    }
+    h1, h2, h3, h4 { line-height: 1.3; margin: 0; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+    h2 { margin: 32px 0 18px; padding-bottom: 6px; border-bottom: 2px solid #2563eb; font-size: 1.35rem; }
+    h3 { font-size: 1.1rem; }
+    h4 { margin-top: 14px; }
+    p, ul, ol { margin: 8px 0; }
+    ul, ol { padding-left: 22px; }
+    li + li { margin-top: 6px; }
+    article + article { margin-top: 22px; }
+    .heading span, .details { color: #475569; font-size: .94rem; }
+    .heading span { font-variant-numeric: tabular-nums; }
+    .details { margin: 3px 0; }
+    .contact { margin: 12px 0 20px; }
+    .download {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+    }
+    @media (max-width: 780px) {
+      nav, .links { justify-content: center; gap: 8px 18px; }
+      nav > a { width: 100%; text-align: center; }
+      main { margin: 0; padding: 26px 18px; border: 0; border-radius: 0; }
+      .heading { flex-direction: column; gap: 4px; }
+      .download { margin-top: 8px; }
+      .contact { gap: 6px 16px; }
+    }
+    @media print {
+      header, .download { display: none; }
+      main { margin: 0; padding: 0; border: 0; }
+      h2, h3, h4, .heading { break-after: avoid; }
+      li { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="./#home">Zequn (Vincent) Chen</a>
+      <div class="links">
+        <a href="./#research">Research</a>
+        <a href="./#experience">Experience</a>
+        <a href="./#publications">Publications</a>
+        <a href="./#education">Education</a>
+        <a href="resume.html" aria-current="page">Résumé</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>Zequn (Vincent) Chen</h1>
+      <a class="download" href="assets/Zequn-Chen-Resume.pdf" download>Download PDF</a>
+    </div>
+    <div class="contact">
+      <a href="mailto:zequn2025@outlook.com">zequn2025@outlook.com</a>
+      <a href="https://github.com/VincctsentChen">GitHub</a>
+      <a href="https://www.linkedin.com/in/zequn-vincent-chen-ba23b9184/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=jRJEiaIAAAAJ&amp;hl=en">Google Scholar</a>
+    </div>
+    <p>Machine learning scientist specializing in LLM post-training and agentic reasoning. Proficient in Python and R, with experience building machine learning systems as an Applied Scientist Intern at Amazon.</p>
+
+    <section>
+      <h2>Education</h2>
+      <article>
+        <div class="heading"><h3>Dartmouth College</h3><span>Mar 2023 – Jan 2027 (expected)</span></div>
+        <p class="details">PhD in Statistics and Machine Learning · Hanover, NH</p>
+        <p>Research in deep reinforcement learning, machine learning, LLM agents, and natural language processing.</p>
+      </article>
+      <article>
+        <div class="heading"><h3>University of Michigan</h3><span>Sep 2021 – Dec 2022</span></div>
+        <p class="details">MS in Operations Research · Ann Arbor, MI</p>
+        <p>Graduated with Distinction · Outstanding Graduate Student</p>
+      </article>
+      <article>
+        <div class="heading"><h3>Wuhan University of Technology</h3><span>Sep 2017 – Jun 2021</span></div>
+        <p class="details">BSc in Finance · Wuhan, China</p>
+        <p>Graduated with Distinction · Outstanding Student</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Work and research experience</h2>
+      <article>
+        <div class="heading"><h3>Thayer School of Engineering, Dartmouth College</h3><span>Jun 2023 – Present</span></div>
+        <p class="details">Graduate Research Assistant · Hanover, NH</p>
+        <h4>Selective ML–LLM–human routing for emergency acuity prediction</h4>
+        <p class="details">Sep 2026 – Present</p>
+        <ul>
+          <li>Built an acuity prediction pipeline using 418,000 MIMIC-IV-ED encounters. Combined chief-complaint embeddings, structured triage features, and XGBoost, keeping each patient in a single training, validation, or test set.</li>
+          <li>Developed a model to flag the risk of severe undertriage. It increased ML automation from 21.5% with conformal prediction to 84.1% while keeping severe undertriage near 0.17%.</li>
+          <li>Routed 84.1% of cases to ML, 4.0% to an LLM, and 11.9% to human review.</li>
+          <li>On the same 45,407 automated encounters, selective LLM intervention increased accuracy from 66.1% to 70.0%, reduced severe undertriage by 59.6%, and reduced large ordinal errors by 29.3%.</li>
+        </ul>
+        <h4>Fairness-constrained reinforcement learning for hypertension treatment</h4>
+        <p class="details">Sep 2024 – Jun 2026</p>
+        <ul>
+          <li>Built a Markov decision process simulator of ten years of hypertension progression to evaluate treatment strategies using numerical features and text features extracted with retrieval-augmented generation.</li>
+          <li>Implemented fairness-constrained deep Q-learning in PyTorch to learn treatment policies and predict ten-year distributions of symptom improvement.</li>
+          <li>In simulation, increased total symptom improvement by 35% and improved the fairness metric by 18%.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="heading"><h3>Amazon</h3><span>Jun 2026 – Sep 2026</span></div>
+        <p class="details">Applied Scientist Intern · Seattle, WA</p>
+        <h4>Seller risk prediction and vision-language model post-training</h4>
+        <ul>
+          <li>Analyzed seller verification data and developed an LLM verifier to identify predictive features while avoiding data leakage.</li>
+          <li>Routed high-confidence cases to ML models and ambiguous cases to an LLM, improving precision by 4% and recall by 11%.</li>
+          <li>Used an AutoResearch agent to automate feature discovery, experiments, and hyperparameter optimization.</li>
+          <li>Developed READ to reduce memorization in multimodal LLMs through adaptive routing, targeted evidence retrieval, and counterfactual verification.</li>
+          <li>Fine-tuned Qwen3.5-9B and integrated READ for ID-document understanding. On unseen templates, extraction accuracy improved by 24% and repetition of memorized information fell by 87%.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="heading"><h3>Wayfair</h3><span>Jun 2025 – Aug 2025</span></div>
+        <p class="details">Machine Learning Scientist Intern · Boston, MA</p>
+        <h4>Product style compatibility and recommendation ranking</h4>
+        <ul>
+          <li>Built an LLM-assisted labeling pipeline on Google Cloud to infer style compatibility from images, metadata, and numerical features. Validated the labels against human annotations.</li>
+          <li>Trained a deep learning model on product-pair embeddings and LLM labels to score unseen pairs, reducing the need for repeated annotation and LLM inference.</li>
+          <li>Developed a sequential recommendation model to predict the embedding of a customer’s next purchase and incorporated product compatibility into ranking.</li>
+          <li>Improved Precision@5 by 6% in offline evaluation by re-ranking recommendations using compatibility probabilities.</li>
+          <li>Published the project’s methods and results on the <a href="https://www.aboutwayfair.com/careers/tech-blog/teaching-wayfairs-catalog-to-see-style-an-llm-powered-style-compatibility-labeling-pipeline-on-google-cloud">Wayfair Tech Blog</a>.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <h3>Programming</h3>
+      <p>Python, R, SQL, MATLAB, Julia</p>
+      <h3>Frameworks and tools</h3>
+      <p>PyTorch, TensorFlow, scikit-learn, NumPy, pandas, Matplotlib, Spark, GCP, BigQuery, AWS, Vertex AI, Git, Cursor, Linux, LangChain, Gurobi, vLLM, Hugging Face</p>
+      <h3>Methods</h3>
+      <p>Machine learning, NLP, agentic AI, supervised fine-tuning, transformers, deep learning, vision-language model post-training, reinforcement learning, RAG, BERT, experimentation, Bayesian methods, search, and ranking</p>
+      <h3>Communication and teamwork</h3>
+      <p>Led and collaborated with engineers, data scientists, clinicians, policymakers, and business managers to validate models and deliver research.</p>
+    </section>
+
+    <section>
+      <h2>Publications and working papers</h2>
+      <ol>
+        <li>Z. Chen, C. Huang, J. Zhang, and H. Wang. READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models. <em>Working paper, targeting CVPR 2027.</em></li>
+        <li>Z. Chen, J. Luo, and G. Ma. Risk-Aware ML–LLM–Human Routing for Emergency Department Acuity Prediction. <em>Working paper, targeting Healthcare Analytics.</em></li>
+        <li>Z. Chen and W. J. Marrero. Boosted Distributional Reinforcement Learning: Analysis and Healthcare Applications. <em>Under major revision at Production and Operations Management.</em></li>
+        <li>Z. Chen, D. Liu, W. J. Marrero, N. C. Jacobson, and T. Thesen. <a href="https://doi.org/10.1016/j.health.2026.100453">A Hierarchical Bayesian Approach for Predictive Analytics of Depression Severity in Medical Students</a>. <em>Healthcare Analytics</em>, 2026, 100453.</li>
+        <li>Z. Chen and W. J. Marrero. <a href="https://doi.org/10.1007/s10729-025-09749-z">A Survey on Optimization and Machine Learning-Based Fair Decision Making in Healthcare</a>. <em>Health Care Management Science</em>, 2026, 29, 5.</li>
+        <li>P. Alluri, Z. Chen, T. Thesen, N. C. Jacobson, and W. J. Marrero. <a href="https://doi.org/10.1093/jamiaopen/ooaf174">Fairness-Aware K-Means Clustering in Digital Mental Health for Higher Education Students: A Generalizable Framework for Equitable Clustering</a>. <em>JAMIA Open</em>, 2026, 9(1), ooaf174.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
